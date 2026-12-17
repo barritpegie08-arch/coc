@@ -1,0 +1,26 @@
+{
+  "name": "clash-of-clans",
+  "version": "1.0.0",
+  "description": "Clash of Clans player lookup with an Express proxy for the official Supercell API",
+  "main": "coc.js",
+  "scripts": {
+    "start": "node coc.js",
+    "dev": "nodemon coc.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "clash-of-clans",
+    "express",
+    "supercell-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

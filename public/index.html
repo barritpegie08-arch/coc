@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Clash of Clans Player Lookup</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Clash of Clans Player Lookup</h1>
+
+  </header>
+
+  <section class="search">
+
+    <input id="playerTag" type="text" placeholder="Enter Player Tag (#P2ABC123)">
+
+    <button id="searchBtn">
+      <span class="spinner"></span>
+      <span class="text">Search</span>
+    </button>
+
+  </section>
+
+  <p id="errorMsg" class="error-msg"></p>
+
+  <div class="container">
+
+    <div class="player-card">
+
+      <img id="townhallImg" src="https://placehold.co/130x130" alt="Town Hall">
+
+      <div class="player-info">
+
+        <h2 id="playerName">Player Name</h2>
+
+        <p id="playerTagText">#PLAYER</p>
+
+        <p><strong>EXP Level:</strong> <span id="expLevel">0</span></p>
+
+        <p><strong>Town Hall:</strong> <span id="townHall">0</span></p>
+
+        <p><strong>Builder Hall:</strong> <span id="builderHall">0</span></p>
+
+      </div>
+
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <h3>Clan</h3>
+
+        <img id="clanIcon" src="https://placehold.co/80x80">
+
+        <p><strong>Name:</strong> <span id="clanName">None</span></p>
+
+        <p><strong>Level:</strong> <span id="clanLevel">0</span></p>
+
+        <p><strong>Role:</strong> <span id="role">Member</span></p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>League</h3>
+
+        <img id="leagueIcon" src="https://placehold.co/80x80">
+
+        <p><strong>Current:</strong> <span id="leagueName">Unranked</span></p>
+
+        <p><strong>Previous:</strong> <span id="previousLeague">None</span></p>
+
+        <p><strong>Trophies:</strong> <span id="trophies">0</span></p>
+
+        <p><strong>Best:</strong> <span id="bestTrophies">0</span></p>
+
+      </div>
+
+    </div>
+
+    <div class="stats">
+
+      <div class="stat">
+        <h4>War Stars</h4>
+        <p id="warStars">0</p>
+      </div>
+
+      <div class="stat">
+        <h4>Clan Capital Contributions</h4>
+        <p id="contributions">0</p>
+      </div>
+
+      <div class="stat">
+        <h4>Defense Wins</h4>
+        <p id="defenseWins">0</p>
+      </div>
+
+      <div class="stat">
+        <h4>BuilderBase Trophies</h4>
+        <p id="builderBaseTrophies">0</p>
+      </div>
+
+      <div class="stat">
+        <h4>Best BuilderBase Trophies</h4>
+        <p id="bestBuilderBaseTrophies">0</p>
+      </div>
+
+      <div class="stat">
+        <h4>Labels</h4>
+        <p id="labels">-</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
